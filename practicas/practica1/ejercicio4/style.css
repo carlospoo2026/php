@@ -1,0 +1,31 @@
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 30px;
+}
+
+/* Caja principal */
+.caja {
+    background-color: white;
+    border: 2px solid green;
+    border-radius: 10px;
+    padding: 25px;
+    width: 80%;
+    max-width: 700px;
+    margin: 30px auto;
+}
+
+/* Título */
+.titulo {
+    text-align: center;
+    color: green;
+}
+
+/* Texto generado con PHP */
+.desde-php {
+    color: green;
+    line-height: 2;
+    font-size: 17px;
+}

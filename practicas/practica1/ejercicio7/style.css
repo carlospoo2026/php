@@ -1,0 +1,10 @@
+.tarjeta {
+            padding: 20px;
+            border-radius: 10px;
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        .tarjeta h3 {
+            margin-top: 0;
+        }

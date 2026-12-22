@@ -1,0 +1,72 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #f0f4f4;
+    color: #222;
+    padding: 40px;
+}
+
+.tarjeta {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 650px;
+    padding: 20px;
+    border: 2px solid #278568;
+    border-radius: 12px;
+}
+
+.tarjeta h1 {
+    font-size: 1.2rem;
+    color: #278568;
+    margin-bottom: 15px;
+}
+
+form label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+form input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #bfc9c5;
+    border-radius: 7px;
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+}
+
+form button {
+    background-color: #278568;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #1d6b52;
+}
+
+.mensaje {
+    background-color: #e8f5ef;
+    border-left: 4px solid #278568;
+    padding: 10px;
+    margin-bottom: 8px;
+    font-size: 1rem;
+}
+
+.aviso {
+    background-color: #fff3cd;
+    border-left: 4px solid #e0ad18;
+    padding: 10px;
+    margin-top: 8px;
+    font-size: 1rem;
+}

@@ -1,0 +1,28 @@
+body {
+    background-color: #e8e4dc;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.evento {
+    background-color: #ffffff;
+    border: 2px solid #d69e36;
+    border-radius: 10px;
+    padding: 25px;
+    width: 350px;
+    color: #333333;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.evento div {
+    margin-bottom: 15px;
+    font-size: 17px;
+}
+
+.evento div:last-child {
+    margin-bottom: 0;
+}

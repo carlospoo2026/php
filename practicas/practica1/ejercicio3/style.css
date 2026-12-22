@@ -1,0 +1,36 @@
+body {
+    font-family: sans-serif;
+    background-color: #f4f7f6;
+    padding: 24px;
+}
+
+.caja {
+    width: 420px;
+    background-color: #ffffff;
+    border: 2px solid #1f5fae;
+    border-radius: 8px;
+    padding: 16px;
+    font-family: sans-serif;
+}
+
+.titulo {
+    margin-top: 0;
+    color: #1f5fae;
+}
+
+.caja p {
+    margin: 8px 0;
+}
+
+.desde-html {
+    color: #1f5fae;
+}
+
+.desde-php {
+    color: #167d57;
+    font-weight: bold;
+}
+
+.segunda {
+    margin: 16px 0 8px;
+}

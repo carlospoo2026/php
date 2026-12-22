@@ -1,0 +1,49 @@
+
+/* ESTILO GENERAL */
+body {
+    background-color: #a7a2b0;
+    font-family: Arial, sans-serif;
+    padding: 30px;
+    margin: 0;
+}
+
+/* TARJETA */
+.card {
+    max-width: 420px;
+    margin: 60px auto;
+    padding: 25px;
+    background: linear-gradient(145deg, #d6c6c6, #F0EAF8);
+    border: 1px solid #D9CBEA;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(110, 80, 145, 0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* EFECTO HOVER */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(110, 80, 145, 0.18);
+}
+
+/* TÍTULO */
+.card h2 {
+    color: #8765A8;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* PÁRRAFOS */
+.card p {
+    color: #5D526B;
+    padding: 12px;
+    margin: 10px 0;
+    background-color: #F8F5FC;
+    border-left: 3px solid #B69ACF;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* DATOS IMPORTANTES */
+.card strong {
+    color: #8765A8;
+}

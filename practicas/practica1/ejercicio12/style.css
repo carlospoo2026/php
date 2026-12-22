@@ -1,0 +1,26 @@
+
+.ficha {
+    width: 420px;
+    background-color: #FFFFFF;
+    border: 2px solid #167D57;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.ficha h3 {
+    color: #167D57;
+    margin-top: 0;
+}
+
+.dato {
+    color: #167D57;
+    font-weight: bold;
+}
+
+.multa {
+    color: #C0392B;
+    font-size: 1.25em;
+    font-weight: bold;
+}

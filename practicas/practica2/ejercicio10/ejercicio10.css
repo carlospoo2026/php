@@ -1,0 +1,46 @@
+
+/* ESTILO GENERAL */
+body {
+    background-color: #F5F1EC;
+    font-family: Arial, sans-serif;
+    padding: 40px;
+    margin: 0;
+}
+
+/* TÍTULO */
+h3 {
+    text-align: center;
+    color: #B97858;
+    font-size: 27px;
+    margin-bottom: 25px;
+}
+
+/* LISTA */
+ul {
+    max-width: 450px;
+    margin: 30px auto;
+    padding: 25px 30px;
+    background: linear-gradient(145deg, #FFFFFF, #F4EAE1);
+    border: 1px solid #E4CFC0;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(130, 90, 65, 0.12);
+    list-style: none;
+}
+
+/* ELEMENTOS DE LA LISTA */
+li {
+    padding: 16px;
+    margin: 12px 0;
+    background-color: #FAF5F0;
+    border-left: 4px solid #D9A486;
+    border-radius: 6px;
+    color: #665348;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* EFECTO AL PASAR EL RATÓN */
+li:hover {
+    background-color: #F0DFD2;
+    transition: 0.3s ease;
+}

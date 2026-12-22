@@ -1,0 +1,80 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f5f4;
+    padding: 40px 20px;
+    color: #222;
+}
+
+.boletin {
+    max-width: 650px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border: 2px solid #258568;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+h1 {
+    color: #258568;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #18815f;
+    color: white;
+    text-align: left;
+    padding: 12px;
+    font-size: 17px;
+}
+
+td {
+    padding: 11px 12px;
+    border: 1px solid #d5d9d7;
+    font-size: 17px;
+}
+
+td:last-child {
+    text-align: right;
+}
+
+th:last-child {
+    text-align: left;
+}
+
+tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+.resultado {
+    margin-top: 20px;
+    padding: 13px 16px;
+    border-left: 5px solid;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.positivo {
+    background-color: #e8f5ef;
+    color: #187653;
+    border-color: #258568;
+}
+
+.negativo {
+    background-color: #fcebea;
+    color: #b83232;
+    border-color: #c0392b;
+}

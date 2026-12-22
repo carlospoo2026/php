@@ -1,0 +1,15 @@
+    .card {
+        margin: 60px auto;
+        padding: 25px;
+        border-radius: 12px;
+        font-family: Arial, sans-serif;
+        width: 340px;
+    }
+
+    .card h3 {
+        text-align: center;
+    }
+
+    .card p {
+        padding: 10px;
+    }

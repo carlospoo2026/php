@@ -1,0 +1,75 @@
+
+body {
+    background-color: #F3F6F8;
+    font-family: Arial, sans-serif;
+    padding: 30px;
+}
+
+.tarjeta {
+    margin: 60px auto;
+    padding: 25px;
+    border-radius: 12px;
+    border: 2px solid;
+    box-shadow: 0 6px 18px rgba(40, 60, 75, 0.10);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 22px rgba(40, 60, 75, 0.16);
+}
+
+.tarjeta h3 {
+    margin-top: 0;
+}
+
+.tarjeta p {
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.tarjeta small {
+    font-weight: bold;
+}
+
+.aviso {
+    background-color: #FFF8E8;
+    border-color: #E5A32A;
+    color: #795719;
+}
+
+.aviso h3 {
+    color: #B7791F;
+}
+
+.aviso p {
+    background-color: #FFF0CC;
+}
+
+.error {
+    background-color: #FFF0F0;
+    border-color: #DC6464;
+    color: #813D3D;
+}
+
+.error h3 {
+    color: #C0392B;
+}
+
+.error p {
+    background-color: #FFE0E0;
+}
+
+.ok {
+    background-color: #EDF8F0;
+    border-color: #54A875;
+    color: #356B49;
+}
+
+.ok h3 {
+    color: #27834B;
+}
+
+.ok p {
+    background-color: #DDF1E3;
+}

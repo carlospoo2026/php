@@ -1,0 +1,46 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef4f7;
+    padding: 30px;
+}
+
+table {
+    width: 400px;
+    margin: 50px auto;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+caption {
+    font-size: 22px;
+    font-weight: bold;
+    color: #164e63;
+    padding: 18px;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #dbe5e9;
+    color: #334155;
+}
+
+td:first-child {
+    font-weight: bold;
+    color: #155e75;
+}
+
+tr:nth-child(even) {
+    background-color: #e0f2f1;
+}
+
+tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}

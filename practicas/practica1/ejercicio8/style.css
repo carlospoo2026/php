@@ -1,0 +1,29 @@
+
+.tarjeta {
+    padding: 20px;
+    border-radius: 10px;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+.aviso {
+    background-color: #FFF3CD;
+    border: 2px solid #B26A00;
+    color: #856404;
+}
+
+.error {
+    background-color: #F8D7DA;
+    border: 2px solid #C0392B;
+    color: #C0392B;
+}
+
+.ok {
+    background-color: #D4EDDA;
+    border: 2px solid #167D57;
+    color: #167D57;
+}
+
+.tarjeta h3 {
+    margin-top: 0;
+}

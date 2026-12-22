@@ -1,0 +1,88 @@
+ * {
+     box-sizing: border-box;
+     margin: 0;
+     padding: 0;
+     font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+ }
+
+ body {
+     background: linear-gradient(135deg, #d2cd72 0%, #bab55e 100%);
+     min-height: 100vh;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     padding: 20px;
+ }
+
+ .card {
+     background-color: #178699;
+     border-radius: 16px;
+     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+     width: 100%;
+     max-width: 440px;
+     padding: 35px 30px;
+ }
+
+ .card h1 {
+     color: #f3f71e;
+     font-size: 1.5rem;
+     font-weight: 700;
+     margin-bottom: 8px;
+     text-align: center;
+ }
+
+ .card p.subtitle {
+     color: #1d5775;
+     font-size: 0.9rem;
+     margin-bottom: 25px;
+     text-align: center;
+ }
+
+ .data-list {
+     list-style: none;
+     display: flex;
+     flex-direction: column;
+     gap: 12px;
+     margin-bottom: 25px;
+ }
+
+ .data-list li {
+     background-color: #e1c10d;
+     border: 1px solid #e2e8f0;
+     border-radius: 8px;
+     padding: 12px 16px;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+ }
+
+ .data-list .label {
+     font-weight: 600;
+     color: #679097;
+     font-size: 0.9rem;
+ }
+
+ .data-list .value {
+     font-weight: 700;
+     color: #506382;
+     font-size: 1rem;
+ }
+
+ .btn-back {
+     display: block;
+     text-align: center;
+     text-decoration: none;
+     width: 100%;
+     padding: 12px;
+     background-color: #e1c10d;
+     color: #3f6065;
+     font-size: 0.95rem;
+     font-weight: 600;
+     border-radius: 8px;
+     transition: all 0.2s ease;
+ }
+
+ .btn-back:hover {
+     background-color: #264d64;
+     color: #7986a6;
+ }
