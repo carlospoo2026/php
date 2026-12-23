@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de pedido</title>
+    <link rel="stylesheet" href="ejercicio3.css">
+</head>
+
+<body>
+
+    <div class="tarjeta">
+
+        <h1>Formulario de pedido</h1>
+
+        <form action="ejercicio3.php" method="get">
+
+            <label for="producto">Base</label>
+            <input type="number" id="base" name="base" value="8" required>
+
+            <label for="unidades">Altura</label>
+            <input type="number" id="altura" name="altura" value="5.5" min="1" step="any" required>
+
+
+            <button type="submit">Calcular</button>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>

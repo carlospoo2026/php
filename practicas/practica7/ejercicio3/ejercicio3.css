@@ -1,55 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f2f4f8;
-    margin: 0;
-    padding: 30px;
+    background: #e9edf5;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
-.contenedor {
-    max-width: 900px;
-    margin: 30px auto;
-    padding: 25px;
-    background-color: white;
-    border: 2px solid #3498db;
-    border-radius: 10px;
+.tarjeta {
+    background: white;
+    width: 650px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
 }
 
 h1 {
     text-align: center;
-    color: #2980b9;
-    margin-bottom: 25px;
+    margin-bottom: 30px;
+    color: #333;
+    font-size: 25px;
 }
 
-table {
-    width: 100%;
-    border-collapse: collapse;
+/* FORMULARIO */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
 }
 
-th, td {
-    border: 1px solid #ddd;
-    padding: 12px;
-}
-
-th {
-    background-color: #3498db;
-    color: white;
-    text-align: center;
-}
-
-td {
-    text-align: center;
-}
-
-td:first-child {
-    text-align: left;
-}
-
-tr:nth-last-child(-n+5) {
-    background-color: #f2f7fc;
-}
-
-tr:last-child {
-    background-color: #dceeff;
+label {
     font-weight: bold;
+    color: #444;
+}
+
+input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+button {
+    margin-top: 10px;
+    padding: 12px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+/* RESULTADOS */
+
+.resultados {
+    display: flex;
+    gap: 15px;
+}
+
+.datos,
+.calculos {
+    flex: 1;
+    padding: 25px 20px;
+    border-radius: 10px;
+}
+
+.datos {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.calculos {
+    background: #ede9fe;
+    color: #5b21b6;
+}
+
+.resultados h2 {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.resultados p {
+    margin-bottom: 15px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+a {
+    display: inline-block;
+    margin-top: 25px;
+    color: #2563eb;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
 }

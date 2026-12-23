@@ -1,27 +1,19 @@
 <?php
 
-$rol = "alumno";
-$matriculaActiva = true;
-$pagoAlDia = false;
-$alumno="Laura Garcia";
-$permisos = match ($rol) {
-    "alumno" => "Ver temario y entregar prácticas",
-    "admin" => "Acceso total",
-    default => "Sin permisos"
-};
-
-if ($matriculaActiva && $pagoAlDia) {
-    $clase = "ok";
-    $mensaje = "Acceso concedido";
-} elseif ($matriculaActiva) {
-    $clase = "aviso";
-    $mensaje = "Pago pendiente";
-} else {
-    $clase = "ko";
-    $mensaje = "Acceso denegado: matrícula inactiva";
-}
+$nombre = htmlspecialchars($_POST['nombre']);
+$curso = htmlspecialchars($_POST['curso']);
+$edad = htmlspecialchars($_POST['edad']);
 
 ?>
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Datos recibidos</title>
+    <link rel="stylesheet" href="ejercicio4.css">
+</head>
 
 <!DOCTYPE html>
 <html lang="es">
@@ -29,56 +21,26 @@ if ($matriculaActiva && $pagoAlDia) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Datos recibidos</title>
     <link rel="stylesheet" href="ejercicio4.css">
-    <title>Acceso a la plataforma</title>
 </head>
 
 <body>
 
-    <div class="contenedor">
+    <div class="tarjeta">
 
-        <h1>Acceso a la plataforma</h1>
+        <h1>Datos recibidos por POST</h1>
 
-        <table>
-    <tr>
-        <th>Concepto</th>
-        <th>Información</th>
-    </tr>
+        <p class="mensaje">
+            <strong><?= $nombre ?></strong> (<?= $edad ?> años) se apunta a <?= $curso ?>
+        </p>
 
-    <tr>
-        <td>Alumno</td>
-        <td><?= $alumno ?></td>
-    </tr>
-
-    <tr>
-        <td>Rol</td>
-        <td><?= $rol ?></td>
-    </tr>
-
-    <tr>
-        <td>Permisos</td>
-        <td><?= $permisos ?></td>
-    </tr>
-
-    <tr>
-        <td>Matrícula</td>
-        <td><?= $matriculaActiva ? "Activa" : "Inactiva" ?></td>
-    </tr>
-
-    <tr>
-        <td>Pago</td>
-        <td><?= $pagoAlDia ? "Al día" : "Pendiente" ?></td>
-    </tr>
-
-    <tr>
-        <td>Estado del acceso</td>
-        <td class="<?= $clase ?>">
-            <?= $mensaje ?>
-        </td>
-    </tr>
-</table>
+        <p class="aviso">
+            Los datos viajan en la petición, no en la URL.
+        </p>
 
     </div>
 
 </body>
+
 </html>
