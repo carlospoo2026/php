@@ -1,37 +1,17 @@
-
 <?php
 
-$socio = "Carlos Pérez";
-$plan = "premium";
-$esAntiguo = false;
-$edad = 67;
+$cliente = htmlspecialchars($_POST['cliente']);
+$producto = htmlspecialchars($_POST['producto']);
+$cantidad = htmlspecialchars($_POST['cantidad']);
+$horas = $_POST['horas'];
+$tarifa = $_POST['tarifa'];
 
-switch ($plan) {
-    case "basico":
-        $cuota = 25;
-        break;
+$base = $horas * $tarifa;
+$base = number_format($base, 2, '.', ',');
 
-    case "premium":
-        $cuota = 45;
-        break;
-
-    default:
-        $cuota = 60;
-}
-
-$descuento = ($esAntiguo || $edad >= 65) ? 10 : 0;
-
-$importeDescuento = $cuota * $descuento / 100;
-$total = $cuota - $importeDescuento;
-
-if ($descuento > 0) {
-    $clase = "ok";
-    $mensaje = "Descuento del $descuento % aplicado";
-} else {
-    $clase = "aviso";
-    $mensaje = "Sin descuento";
-}
-
+$iva = 21;
+$total = $base * (1 + $iva / 100);
+$total = number_format($total, 2, '.', ',');
 ?>
 
 <!DOCTYPE html>
@@ -40,54 +20,24 @@ if ($descuento > 0) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presupuesto calculado</title>
     <link rel="stylesheet" href="ejercicio5.css">
-    <title>Cuota del gimnasio</title>
 </head>
 
 <body>
 
-    <div class="contenedor">
+    <main class="contenedor">
 
-        <h1>Cuota del gimnasio</h1>
+        <h2>Presupuesto calculado</h2>
 
-        <table>
+        <p>Presupuesto para <strong><?= $cliente ?></strong></p>
 
-            <tr>
-                <th>Concepto</th>
-                <th>Información</th>
-            </tr>
+        <p>Base: <?= $base ?> €</p>
 
-            <tr>
-                <td>Socio</td>
-                <td><?= $socio ?></td>
-            </tr>
+        <p>Con el 21 % de IVA: <?= $total ?> €</p>
 
-            <tr>
-                <td>Plan</td>
-                <td><?= $plan ?></td>
-            </tr>
-            <tr>
-                <td>Cuota base</td>
-                <td><?= number_format($cuota, 2, ',', '.') ?> €</td>
-            </tr>
-
-            <tr>
-                <td>Descuento</td>
-                <td><?= $descuento ?> %</td>
-            </tr>
-
-            <tr>
-                <td><strong>Total a Pagar</strong></td>
-                <td><strong><?= number_format($total, 2, ',', '.') ?> €</strong></td>
-            </tr>
-
-        </table>
-
-        <p class="<?= $clase ?>">
-            <?= $mensaje ?>
-        </p>
-
-    </div>
+    </main>
 
 </body>
+
 </html>

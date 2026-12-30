@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presupuesto de un taller</title>
+    <link rel="stylesheet" href="ejercicio5.css">
+</head>
+
+<body>
+
+    <main class="contenedor">
+
+        <h2>Presupuesto de un taller</h2>
+
+        <form action="ejercicio5.php" method="POST">
+
+            <label for="cliente">Cliente</label>
+            <input type="text" id="cliente" name="cliente" value="Talleres Norte" required>
+
+            <label for="horas">Horas de trabajo</label>
+            <input type="number" id="horas" name="horas" value="10" min="1" required>
+
+            <label for="tarifa">Tarifa por hora (€)</label>
+            <input type="number" id="tarifa" name="tarifa" value="35" min="0" required>
+
+            <!-- Campos necesarios para el PHP existente -->
+            <input type="hidden" name="producto" value="">
+            <input type="hidden" name="cantidad" value="">
+
+            <button type="submit">Calcular presupuesto</button>
+
+        </form>
+
+    </main>
+
+</body>
+
+</html>
